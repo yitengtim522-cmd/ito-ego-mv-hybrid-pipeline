@@ -1,4 +1,4 @@
-# ego-mv-hybrid-pipeline
+# ito-ego-mv-hybrid-pipeline
 
 > 基于 **`ego(lite)` AI 可控浏览器** 的双引擎（**Gemini Web Agent** + **Muse**）与本地 **Python / FFmpeg 2.5D 合成** 混合动画 MV 自动化制作技能包（Agent Skill）。
 
@@ -11,7 +11,7 @@
 2. **全片 AI 视频成本高、耗时久**：数十个镜头全部走 API 按秒计费或人工逐个拖拽上传，工作量极大。
 3. **跨平台画面与字幕不统一**：不同生成引擎输出的分辨率、帧率、码率各异，且缺少统一的空间转场与卡点字幕。
 
-**`ego-mv-hybrid-pipeline`** 将经过端到端验证的混合制作流程封装为标准化的 AI Agent Skill，使支持命令行与文件读写的 AI Agent（如 Antigravity、Codex、Claude Code、Cursor 等）可以自动完成：
+**`ito-ego-mv-hybrid-pipeline`** 将经过端到端验证的混合制作流程封装为标准化的 AI Agent Skill，使支持命令行与文件读写的 AI Agent（如 Antigravity、Codex、Claude Code、Cursor 等）可以自动完成：
 - 按音乐时间码切分音频与规划分镜；
 - 通过 **`ego(lite)`** 浏览器自动化操控网页端视频生成引擎（继承浏览器真实登录态，无需额外接入复杂 API）；
 - 根据镜头特征在 **Gemini Web Agent**、**Muse** 与 **本地 2.5D 运镜** 之间动态路由；
@@ -73,7 +73,7 @@ flowchart LR
 ## 四、仓库结构
 
 ```text
-ego-mv-hybrid-pipeline/
+ito-ego-mv-hybrid-pipeline/
 ├── README.md                      # 项目说明、技术架构与快速上手指南
 ├── SKILL.md                       # 标准 Agent Skill 入口文件（供 AI Agent 加载执行）
 ├── scripts/
@@ -90,7 +90,7 @@ ego-mv-hybrid-pipeline/
 ## 五、安装与快速复现
 
 ### 方式 1：作为标准 Skill 安装
-将本仓库克隆或复制到你的 AI Agent 技能目录中（例如 `~/.gemini/config/skills/ego-mv-hybrid-pipeline` 或 `~/.agents/skills/ego-mv-hybrid-pipeline`），确保 `SKILL.md` 位于技能根目录。
+将本仓库克隆或复制到你的 AI Agent 技能目录中（例如 `~/.gemini/config/skills/ito-ego-mv-hybrid-pipeline` 或 `~/.agents/skills/ito-ego-mv-hybrid-pipeline`），确保 `SKILL.md` 位于技能根目录。
 
 ### 方式 2：直接发给任意 AI Agent 复现
 将本仓库链接（或 `SKILL.md`）发给你的 AI Agent，并附上你的音频、歌词和独立参考图，使用以下启动指令：

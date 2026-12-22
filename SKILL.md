@@ -1,9 +1,9 @@
 ---
-name: ego-mv-hybrid-pipeline
+name: ito-ego-mv-hybrid-pipeline
 description: "通过 ego(lite) 浏览器双引擎（Gemini Web Agent + Muse）结合本地 Python/FFmpeg 2.5D 合成，批量制作高人物一致性混合动画 MV 的标准工作流与脚本工具包。适用于需要保留多角色辨识度、通过浏览器复用已有网页端视频生成能力、并统一叠加空间转场与逐字歌词字幕的 MV 与动画短片制作。"
 ---
 
-# ego-mv-hybrid-pipeline
+# ito-ego-mv-hybrid-pipeline
 
 本技能定义了基于 **`ego(lite)` AI 可控浏览器** 驱动 **Gemini Web Agent** 与 **Muse** 双引擎，并结合本地 **Python + FFmpeg 2.5D 合成** 的混合动画 MV 标准生产流程。
 
